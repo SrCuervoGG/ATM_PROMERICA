@@ -163,7 +163,7 @@
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = SystemColors.GradientInactiveCaption;
-            ClientSize = new Size(867, 732);
+            ClientSize = new Size(868, 730);
             Controls.Add(btnREGRESARRR);
             Controls.Add(btnDEPOSITAR);
             Controls.Add(btnSIENNN);
