@@ -34,6 +34,7 @@
             btnREGRESAR = new Button();
             lblTIPOOP = new Label();
             label1 = new Label();
+            lblSaldo = new Label();
             SuspendLayout();
             // 
             // lblBIENVENIDO
@@ -41,7 +42,7 @@
             lblBIENVENIDO.AutoSize = true;
             lblBIENVENIDO.Font = new Font("Segoe UI Semibold", 20.25F, FontStyle.Bold | FontStyle.Italic);
             lblBIENVENIDO.ForeColor = Color.CornflowerBlue;
-            lblBIENVENIDO.Location = new Point(282, 79);
+            lblBIENVENIDO.Location = new Point(380, 73);
             lblBIENVENIDO.Name = "lblBIENVENIDO";
             lblBIENVENIDO.Size = new Size(192, 37);
             lblBIENVENIDO.TabIndex = 0;
@@ -98,18 +99,29 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.Location = new Point(435, 539);
+            label1.Font = new Font("Segoe UI Semibold", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label1.Location = new Point(380, 540);
             label1.Name = "label1";
-            label1.Size = new Size(110, 15);
+            label1.Size = new Size(175, 25);
             label1.TabIndex = 6;
             label1.Text = "TU SALDO ACTUAL";
+            // 
+            // lblSaldo
+            // 
+            lblSaldo.BorderStyle = BorderStyle.Fixed3D;
+            lblSaldo.Font = new Font("Segoe UI", 15.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            lblSaldo.Location = new Point(403, 578);
+            lblSaldo.Name = "lblSaldo";
+            lblSaldo.Size = new Size(123, 34);
+            lblSaldo.TabIndex = 7;
             // 
             // Form2
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = SystemColors.GradientInactiveCaption;
-            ClientSize = new Size(931, 848);
+            ClientSize = new Size(931, 749);
+            Controls.Add(lblSaldo);
             Controls.Add(label1);
             Controls.Add(lblTIPOOP);
             Controls.Add(btnREGRESAR);
@@ -117,7 +129,6 @@
             Controls.Add(btnEFECTIVO);
             Controls.Add(lblBIENVENIDO);
             Name = "Form2";
-            Text = "Form2";
             ResumeLayout(false);
             PerformLayout();
         }
@@ -130,5 +141,6 @@
         private Button btnREGRESAR;
         private Label lblTIPOOP;
         private Label label1;
+        private Label lblSaldo;
     }
 }

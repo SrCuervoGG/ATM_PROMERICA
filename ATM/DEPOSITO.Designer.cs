@@ -2,15 +2,8 @@
 {
     partial class DEPOSITO
     {
-        /// <summary>
-        /// Required designer variable.
-        /// </summary>
         private System.ComponentModel.IContainer components = null;
 
-        /// <summary>
-        /// Clean up any resources being used.
-        /// </summary>
-        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
         protected override void Dispose(bool disposing)
         {
             if (disposing && (components != null))
@@ -22,10 +15,6 @@
 
         #region Windows Form Designer generated code
 
-        /// <summary>
-        /// Required method for Designer support - do not modify
-        /// the contents of this method with the code editor.
-        /// </summary>
         private void InitializeComponent()
         {
             label1 = new Label();
@@ -45,7 +34,7 @@
             // 
             label1.AutoSize = true;
             label1.Font = new Font("Segoe UI", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label1.Location = new Point(267, 125);
+            label1.Location = new Point(267, 31);
             label1.Name = "label1";
             label1.Size = new Size(356, 30);
             label1.TabIndex = 0;
@@ -54,7 +43,7 @@
             // txtCANTIDAD
             // 
             txtCANTIDAD.Font = new Font("Segoe UI", 27.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            txtCANTIDAD.Location = new Point(344, 255);
+            txtCANTIDAD.Location = new Point(344, 161);
             txtCANTIDAD.Name = "txtCANTIDAD";
             txtCANTIDAD.Size = new Size(211, 57);
             txtCANTIDAD.TabIndex = 1;
@@ -62,7 +51,7 @@
             // btnLIMPIARRR
             // 
             btnLIMPIARRR.Font = new Font("Segoe UI Semibold", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnLIMPIARRR.Location = new Point(210, 278);
+            btnLIMPIARRR.Location = new Point(210, 184);
             btnLIMPIARRR.Name = "btnLIMPIARRR";
             btnLIMPIARRR.Size = new Size(97, 34);
             btnLIMPIARRR.TabIndex = 2;
@@ -73,7 +62,7 @@
             // btnUNOO
             // 
             btnUNOO.Font = new Font("Segoe UI", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnUNOO.Location = new Point(112, 432);
+            btnUNOO.Location = new Point(114, 270);
             btnUNOO.Name = "btnUNOO";
             btnUNOO.Size = new Size(72, 66);
             btnUNOO.TabIndex = 3;
@@ -84,7 +73,7 @@
             // btnSINCOO
             // 
             btnSINCOO.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnSINCOO.Location = new Point(225, 433);
+            btnSINCOO.Location = new Point(227, 271);
             btnSINCOO.Name = "btnSINCOO";
             btnSINCOO.Size = new Size(72, 63);
             btnSINCOO.TabIndex = 4;
@@ -95,7 +84,7 @@
             // btnDIEESS
             // 
             btnDIEESS.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnDIEESS.Location = new Point(344, 434);
+            btnDIEESS.Location = new Point(346, 272);
             btnDIEESS.Name = "btnDIEESS";
             btnDIEESS.Size = new Size(72, 65);
             btnDIEESS.TabIndex = 5;
@@ -106,7 +95,7 @@
             // btnVEINTEE
             // 
             btnVEINTEE.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnVEINTEE.Location = new Point(483, 434);
+            btnVEINTEE.Location = new Point(485, 272);
             btnVEINTEE.Name = "btnVEINTEE";
             btnVEINTEE.Size = new Size(72, 64);
             btnVEINTEE.TabIndex = 6;
@@ -117,7 +106,7 @@
             // btnSINCUENTAA
             // 
             btnSINCUENTAA.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnSINCUENTAA.Location = new Point(609, 434);
+            btnSINCUENTAA.Location = new Point(611, 272);
             btnSINCUENTAA.Name = "btnSINCUENTAA";
             btnSINCUENTAA.Size = new Size(72, 64);
             btnSINCUENTAA.TabIndex = 7;
@@ -129,7 +118,7 @@
             // 
             btnSIENNN.BackColor = SystemColors.ButtonFace;
             btnSIENNN.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnSIENNN.Location = new Point(729, 434);
+            btnSIENNN.Location = new Point(731, 272);
             btnSIENNN.Name = "btnSIENNN";
             btnSIENNN.Size = new Size(72, 63);
             btnSIENNN.TabIndex = 8;
@@ -140,17 +129,18 @@
             // btnDEPOSITAR
             // 
             btnDEPOSITAR.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnDEPOSITAR.Location = new Point(384, 547);
+            btnDEPOSITAR.Location = new Point(384, 416);
             btnDEPOSITAR.Name = "btnDEPOSITAR";
             btnDEPOSITAR.Size = new Size(161, 64);
             btnDEPOSITAR.TabIndex = 9;
             btnDEPOSITAR.Text = "DEPOSITAR";
             btnDEPOSITAR.UseVisualStyleBackColor = true;
+            btnDEPOSITAR.Click += btnDEPOSITAR_Click;
             // 
             // btnREGRESARRR
             // 
             btnREGRESARRR.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnREGRESARRR.Location = new Point(729, 673);
+            btnREGRESARRR.Location = new Point(640, 519);
             btnREGRESARRR.Name = "btnREGRESARRR";
             btnREGRESARRR.Size = new Size(123, 37);
             btnREGRESARRR.TabIndex = 10;
