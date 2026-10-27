@@ -40,19 +40,20 @@
             // lblBIENVENIDO
             // 
             lblBIENVENIDO.AutoSize = true;
-            lblBIENVENIDO.Font = new Font("Segoe UI Semibold", 20.25F, FontStyle.Bold | FontStyle.Italic);
+            lblBIENVENIDO.Font = new Font("Segoe UI", 72F, FontStyle.Bold | FontStyle.Italic, GraphicsUnit.Point, 0);
             lblBIENVENIDO.ForeColor = Color.CornflowerBlue;
-            lblBIENVENIDO.Location = new Point(380, 73);
+            lblBIENVENIDO.ImageAlign = ContentAlignment.TopCenter;
+            lblBIENVENIDO.Location = new Point(225, 31);
             lblBIENVENIDO.Name = "lblBIENVENIDO";
-            lblBIENVENIDO.Size = new Size(192, 37);
+            lblBIENVENIDO.Size = new Size(641, 128);
             lblBIENVENIDO.TabIndex = 0;
-            lblBIENVENIDO.Text = "BIENVENIDO!,";
+            lblBIENVENIDO.Text = "BIENVENIDO";
             // 
             // btnEFECTIVO
             // 
             btnEFECTIVO.BackColor = Color.MediumSpringGreen;
-            btnEFECTIVO.Font = new Font("Segoe UI Semibold", 18F, FontStyle.Bold);
-            btnEFECTIVO.Location = new Point(305, 312);
+            btnEFECTIVO.Font = new Font("Segoe UI", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnEFECTIVO.Location = new Point(331, 246);
             btnEFECTIVO.Name = "btnEFECTIVO";
             btnEFECTIVO.Size = new Size(314, 65);
             btnEFECTIVO.TabIndex = 2;
@@ -63,9 +64,9 @@
             // btnDEPOSITO
             // 
             btnDEPOSITO.BackColor = Color.MediumAquamarine;
-            btnDEPOSITO.Font = new Font("Segoe UI Semibold", 14.25F, FontStyle.Bold);
+            btnDEPOSITO.Font = new Font("Segoe UI", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnDEPOSITO.ForeColor = SystemColors.ControlText;
-            btnDEPOSITO.Location = new Point(305, 424);
+            btnDEPOSITO.Location = new Point(331, 358);
             btnDEPOSITO.Name = "btnDEPOSITO";
             btnDEPOSITO.Size = new Size(314, 68);
             btnDEPOSITO.TabIndex = 3;
@@ -90,17 +91,17 @@
             // 
             lblTIPOOP.AutoSize = true;
             lblTIPOOP.Font = new Font("Segoe UI Semibold", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblTIPOOP.Location = new Point(305, 248);
+            lblTIPOOP.Location = new Point(331, 182);
             lblTIPOOP.Name = "lblTIPOOP";
             lblTIPOOP.Size = new Size(314, 25);
             lblTIPOOP.TabIndex = 5;
-            lblTIPOOP.Text = "SELECCIONA  TIPO DE OPERACION";
+            lblTIPOOP.Text = "SELECCIONA  TIPO DE OPERACIÓN";
             // 
             // label1
             // 
             label1.AutoSize = true;
             label1.Font = new Font("Segoe UI Semibold", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label1.Location = new Point(380, 540);
+            label1.Location = new Point(401, 472);
             label1.Name = "label1";
             label1.Size = new Size(175, 25);
             label1.TabIndex = 6;
@@ -110,7 +111,7 @@
             // 
             lblSaldo.BorderStyle = BorderStyle.Fixed3D;
             lblSaldo.Font = new Font("Segoe UI", 15.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            lblSaldo.Location = new Point(403, 578);
+            lblSaldo.Location = new Point(427, 513);
             lblSaldo.Name = "lblSaldo";
             lblSaldo.Size = new Size(123, 34);
             lblSaldo.TabIndex = 7;
@@ -120,7 +121,7 @@
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = SystemColors.GradientInactiveCaption;
-            ClientSize = new Size(931, 749);
+            ClientSize = new Size(975, 631);
             Controls.Add(lblSaldo);
             Controls.Add(label1);
             Controls.Add(lblTIPOOP);

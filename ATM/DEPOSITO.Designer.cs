@@ -33,17 +33,17 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.Font = new Font("Segoe UI", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label1.Location = new Point(267, 31);
+            label1.Font = new Font("Segoe UI", 27.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label1.Location = new Point(104, 19);
             label1.Name = "label1";
-            label1.Size = new Size(356, 30);
+            label1.Size = new Size(621, 50);
             label1.TabIndex = 0;
             label1.Text = "INGRESE CANTIDAD A DEPOSITAR";
             // 
             // txtCANTIDAD
             // 
             txtCANTIDAD.Font = new Font("Segoe UI", 27.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            txtCANTIDAD.Location = new Point(344, 161);
+            txtCANTIDAD.Location = new Point(303, 157);
             txtCANTIDAD.Name = "txtCANTIDAD";
             txtCANTIDAD.Size = new Size(211, 57);
             txtCANTIDAD.TabIndex = 1;
@@ -51,7 +51,7 @@
             // btnLIMPIARRR
             // 
             btnLIMPIARRR.Font = new Font("Segoe UI Semibold", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnLIMPIARRR.Location = new Point(210, 184);
+            btnLIMPIARRR.Location = new Point(188, 180);
             btnLIMPIARRR.Name = "btnLIMPIARRR";
             btnLIMPIARRR.Size = new Size(97, 34);
             btnLIMPIARRR.TabIndex = 2;
@@ -62,9 +62,9 @@
             // btnUNOO
             // 
             btnUNOO.Font = new Font("Segoe UI", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnUNOO.Location = new Point(114, 270);
+            btnUNOO.Location = new Point(104, 272);
             btnUNOO.Name = "btnUNOO";
-            btnUNOO.Size = new Size(72, 66);
+            btnUNOO.Size = new Size(72, 63);
             btnUNOO.TabIndex = 3;
             btnUNOO.Text = "$1";
             btnUNOO.UseVisualStyleBackColor = true;
@@ -72,8 +72,8 @@
             // 
             // btnSINCOO
             // 
-            btnSINCOO.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnSINCOO.Location = new Point(227, 271);
+            btnSINCOO.Font = new Font("Segoe UI", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnSINCOO.Location = new Point(303, 272);
             btnSINCOO.Name = "btnSINCOO";
             btnSINCOO.Size = new Size(72, 63);
             btnSINCOO.TabIndex = 4;
@@ -83,10 +83,10 @@
             // 
             // btnDIEESS
             // 
-            btnDIEESS.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnDIEESS.Location = new Point(346, 272);
+            btnDIEESS.Font = new Font("Segoe UI", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnDIEESS.Location = new Point(203, 272);
             btnDIEESS.Name = "btnDIEESS";
-            btnDIEESS.Size = new Size(72, 65);
+            btnDIEESS.Size = new Size(72, 63);
             btnDIEESS.TabIndex = 5;
             btnDIEESS.Text = "$10";
             btnDIEESS.UseVisualStyleBackColor = true;
@@ -94,10 +94,10 @@
             // 
             // btnVEINTEE
             // 
-            btnVEINTEE.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnVEINTEE.Location = new Point(485, 272);
+            btnVEINTEE.Font = new Font("Segoe UI", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnVEINTEE.Location = new Point(442, 272);
             btnVEINTEE.Name = "btnVEINTEE";
-            btnVEINTEE.Size = new Size(72, 64);
+            btnVEINTEE.Size = new Size(72, 63);
             btnVEINTEE.TabIndex = 6;
             btnVEINTEE.Text = "$20";
             btnVEINTEE.UseVisualStyleBackColor = true;
@@ -105,10 +105,10 @@
             // 
             // btnSINCUENTAA
             // 
-            btnSINCUENTAA.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnSINCUENTAA.Location = new Point(611, 272);
+            btnSINCUENTAA.Font = new Font("Segoe UI", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnSINCUENTAA.Location = new Point(548, 272);
             btnSINCUENTAA.Name = "btnSINCUENTAA";
-            btnSINCUENTAA.Size = new Size(72, 64);
+            btnSINCUENTAA.Size = new Size(72, 63);
             btnSINCUENTAA.TabIndex = 7;
             btnSINCUENTAA.Text = "$50";
             btnSINCUENTAA.UseVisualStyleBackColor = true;
@@ -116,9 +116,9 @@
             // 
             // btnSIENNN
             // 
-            btnSIENNN.BackColor = SystemColors.ButtonFace;
-            btnSIENNN.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnSIENNN.Location = new Point(731, 272);
+            btnSIENNN.BackColor = SystemColors.ButtonHighlight;
+            btnSIENNN.Font = new Font("Segoe UI", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnSIENNN.Location = new Point(653, 272);
             btnSIENNN.Name = "btnSIENNN";
             btnSIENNN.Size = new Size(72, 63);
             btnSIENNN.TabIndex = 8;
@@ -129,7 +129,7 @@
             // btnDEPOSITAR
             // 
             btnDEPOSITAR.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnDEPOSITAR.Location = new Point(384, 416);
+            btnDEPOSITAR.Location = new Point(329, 380);
             btnDEPOSITAR.Name = "btnDEPOSITAR";
             btnDEPOSITAR.Size = new Size(161, 64);
             btnDEPOSITAR.TabIndex = 9;
@@ -140,7 +140,7 @@
             // btnREGRESARRR
             // 
             btnREGRESARRR.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnREGRESARRR.Location = new Point(640, 519);
+            btnREGRESARRR.Location = new Point(602, 474);
             btnREGRESARRR.Name = "btnREGRESARRR";
             btnREGRESARRR.Size = new Size(123, 37);
             btnREGRESARRR.TabIndex = 10;
@@ -153,7 +153,7 @@
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = SystemColors.GradientInactiveCaption;
-            ClientSize = new Size(868, 730);
+            ClientSize = new Size(833, 560);
             Controls.Add(btnREGRESARRR);
             Controls.Add(btnDEPOSITAR);
             Controls.Add(btnSIENNN);
