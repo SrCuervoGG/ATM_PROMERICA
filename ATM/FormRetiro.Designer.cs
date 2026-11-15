@@ -33,28 +33,28 @@
             // lblRETIRO
             // 
             lblRETIRO.AutoSize = true;
-            lblRETIRO.Font = new Font("Arial", 27.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblRETIRO.Location = new Point(94, 40);
+            lblRETIRO.Font = new Font("Arial", 45F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblRETIRO.Location = new Point(195, 48);
             lblRETIRO.Name = "lblRETIRO";
-            lblRETIRO.Size = new Size(600, 44);
+            lblRETIRO.Size = new Size(960, 70);
             lblRETIRO.TabIndex = 0;
             lblRETIRO.Text = "INGRESE CANTIDAD A RETIRAR";
             // 
             // txtCANTIDAD
             // 
-            txtCANTIDAD.Font = new Font("Segoe UI", 27.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            txtCANTIDAD.Location = new Point(297, 163);
+            txtCANTIDAD.Font = new Font("Segoe UI", 39.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            txtCANTIDAD.Location = new Point(575, 197);
             txtCANTIDAD.Name = "txtCANTIDAD";
             txtCANTIDAD.ReadOnly = true;
-            txtCANTIDAD.Size = new Size(186, 57);
+            txtCANTIDAD.Size = new Size(259, 78);
             txtCANTIDAD.TabIndex = 1;
             // 
             // btnSINCO
             // 
-            btnSINCO.Font = new Font("Segoe UI", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnSINCO.Location = new Point(187, 258);
+            btnSINCO.Font = new Font("Segoe UI", 20.25F, FontStyle.Bold);
+            btnSINCO.Location = new Point(440, 325);
             btnSINCO.Name = "btnSINCO";
-            btnSINCO.Size = new Size(64, 60);
+            btnSINCO.Size = new Size(92, 90);
             btnSINCO.TabIndex = 2;
             btnSINCO.Text = "$5";
             btnSINCO.UseVisualStyleBackColor = true;
@@ -62,10 +62,10 @@
             // 
             // btnDIEZ
             // 
-            btnDIEZ.Font = new Font("Segoe UI", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnDIEZ.Location = new Point(297, 257);
+            btnDIEZ.Font = new Font("Segoe UI", 20.25F, FontStyle.Bold);
+            btnDIEZ.Location = new Point(575, 326);
             btnDIEZ.Name = "btnDIEZ";
-            btnDIEZ.Size = new Size(64, 59);
+            btnDIEZ.Size = new Size(92, 89);
             btnDIEZ.TabIndex = 3;
             btnDIEZ.Text = "$10";
             btnDIEZ.UseVisualStyleBackColor = true;
@@ -73,10 +73,10 @@
             // 
             // btnVEINTE
             // 
-            btnVEINTE.Font = new Font("Segoe UI", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnVEINTE.Location = new Point(419, 257);
+            btnVEINTE.Font = new Font("Segoe UI", 20.25F, FontStyle.Bold);
+            btnVEINTE.Location = new Point(742, 327);
             btnVEINTE.Name = "btnVEINTE";
-            btnVEINTE.Size = new Size(64, 58);
+            btnVEINTE.Size = new Size(92, 88);
             btnVEINTE.TabIndex = 4;
             btnVEINTE.Text = "$20";
             btnVEINTE.UseVisualStyleBackColor = true;
@@ -84,10 +84,10 @@
             // 
             // btnSINCUENTA
             // 
-            btnSINCUENTA.Font = new Font("Segoe UI", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnSINCUENTA.Location = new Point(521, 257);
+            btnSINCUENTA.Font = new Font("Segoe UI", 20.25F, FontStyle.Bold);
+            btnSINCUENTA.Location = new Point(880, 328);
             btnSINCUENTA.Name = "btnSINCUENTA";
-            btnSINCUENTA.Size = new Size(64, 57);
+            btnSINCUENTA.Size = new Size(92, 87);
             btnSINCUENTA.TabIndex = 5;
             btnSINCUENTA.Text = "$50";
             btnSINCUENTA.UseVisualStyleBackColor = true;
@@ -95,10 +95,10 @@
             // 
             // btnSIEN
             // 
-            btnSIEN.Font = new Font("Segoe UI", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnSIEN.Location = new Point(621, 257);
+            btnSIEN.Font = new Font("Segoe UI", 20.25F, FontStyle.Bold);
+            btnSIEN.Location = new Point(1019, 324);
             btnSIEN.Name = "btnSIEN";
-            btnSIEN.Size = new Size(73, 57);
+            btnSIEN.Size = new Size(109, 87);
             btnSIEN.TabIndex = 6;
             btnSIEN.Text = "$100";
             btnSIEN.UseVisualStyleBackColor = true;
@@ -106,10 +106,10 @@
             // 
             // btnRETIRAR
             // 
-            btnRETIRAR.Font = new Font("Segoe UI", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnRETIRAR.Location = new Point(319, 364);
+            btnRETIRAR.Font = new Font("Segoe UI", 20.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnRETIRAR.Location = new Point(601, 462);
             btnRETIRAR.Name = "btnRETIRAR";
-            btnRETIRAR.Size = new Size(145, 56);
+            btnRETIRAR.Size = new Size(213, 60);
             btnRETIRAR.TabIndex = 7;
             btnRETIRAR.Text = "RETIRAR";
             btnRETIRAR.UseVisualStyleBackColor = true;
@@ -117,10 +117,10 @@
             // 
             // btnLIMPIARR
             // 
-            btnLIMPIARR.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnLIMPIARR.Location = new Point(133, 185);
+            btnLIMPIARR.Font = new Font("Segoe UI", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnLIMPIARR.Location = new Point(376, 233);
             btnLIMPIARR.Name = "btnLIMPIARR";
-            btnLIMPIARR.Size = new Size(145, 35);
+            btnLIMPIARR.Size = new Size(173, 42);
             btnLIMPIARR.TabIndex = 8;
             btnLIMPIARR.Text = "LIMPIAR";
             btnLIMPIARR.UseVisualStyleBackColor = true;
@@ -128,10 +128,10 @@
             // 
             // btnREGRESAR
             // 
-            btnREGRESAR.Font = new Font("Segoe UI", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnREGRESAR.Location = new Point(532, 471);
+            btnREGRESAR.Font = new Font("Segoe UI", 20.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnREGRESAR.Location = new Point(991, 586);
             btnREGRESAR.Name = "btnREGRESAR";
-            btnREGRESAR.Size = new Size(146, 37);
+            btnREGRESAR.Size = new Size(164, 45);
             btnREGRESAR.TabIndex = 9;
             btnREGRESAR.Text = "REGRESAR";
             btnREGRESAR.UseVisualStyleBackColor = true;
@@ -139,10 +139,10 @@
             // 
             // btnUNO
             // 
-            btnUNO.Font = new Font("Segoe UI", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnUNO.Location = new Point(78, 258);
+            btnUNO.Font = new Font("Segoe UI", 20.25F, FontStyle.Bold);
+            btnUNO.Location = new Point(310, 324);
             btnUNO.Name = "btnUNO";
-            btnUNO.Size = new Size(64, 60);
+            btnUNO.Size = new Size(92, 90);
             btnUNO.TabIndex = 10;
             btnUNO.Text = "$1";
             btnUNO.UseVisualStyleBackColor = true;
@@ -153,7 +153,7 @@
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = SystemColors.GradientInactiveCaption;
-            ClientSize = new Size(773, 544);
+            ClientSize = new Size(1370, 684);
             Controls.Add(btnUNO);
             Controls.Add(btnREGRESAR);
             Controls.Add(btnLIMPIARR);
@@ -167,6 +167,7 @@
             Controls.Add(lblRETIRO);
             Name = "FormRetiro";
             Text = "FormRetiro";
+            WindowState = FormWindowState.Maximized;
             ResumeLayout(false);
             PerformLayout();
         }
