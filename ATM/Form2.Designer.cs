@@ -78,15 +78,12 @@
             // 
             // btnREGRESAR
             // 
-            btnREGRESAR.BackColor = SystemColors.ButtonFace;
-            btnREGRESAR.Font = new Font("Segoe UI Semibold", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnREGRESAR.ForeColor = SystemColors.ActiveCaptionText;
-            btnREGRESAR.Location = new Point(621, 779);
+            btnREGRESAR.Font = new Font("Segoe UI", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnREGRESAR.Location = new Point(973, 616);
             btnREGRESAR.Name = "btnREGRESAR";
-            btnREGRESAR.Size = new Size(129, 41);
-            btnREGRESAR.TabIndex = 4;
+            btnREGRESAR.Size = new Size(131, 44);
+            btnREGRESAR.TabIndex = 9;
             btnREGRESAR.Text = "REGRESAR";
-            btnREGRESAR.UseVisualStyleBackColor = false;
             btnREGRESAR.Click += btnREGRESAR_Click;
             // 
             // lblTIPOOP

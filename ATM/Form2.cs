@@ -61,7 +61,7 @@ namespace ATM
                     }
                 }
             }
-            catch (Exception ex) 
+            catch (Exception ex)
             {
                 MessageBox.Show("Error al cargar los datos: " + ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
@@ -90,7 +90,7 @@ namespace ATM
             }
         }
 
-        private void btnREGRESAR_Click(object sender, EventArgs e) => CambiarFormulario(new Form1());
+
         private void btnEFECTIVO_Click(object sender, EventArgs e) => CambiarFormulario(new FormRetiro(nombreUsuario));
         private void btnDEPOSITO_Click(object sender, EventArgs e) => CambiarFormulario(new DEPOSITO(nombreUsuario));
 
@@ -102,5 +102,10 @@ namespace ATM
         }
 
         private void pictureBox1_Click(object sender, EventArgs e) { }
+
+        private void btnREGRESAR_Click(object sender, EventArgs e)
+        {
+            CambiarFormulario(new Form1());
+        }
     }
 }
